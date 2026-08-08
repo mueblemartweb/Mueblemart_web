@@ -224,25 +224,28 @@ const philosophy = [
 
 export function Philosophy() {
   return (
-    <section id="filosofia" className="z-0 bg-mist py-28 md:sticky md:top-0 lg:py-36">
+    <section id="filosofia" className="sticky top-0 z-0 bg-mist py-14 md:py-28 lg:py-36">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <Reveal className="mx-auto max-w-2xl text-center">
           <Eyebrow>Nuestra filosofía</Eyebrow>
-          <h2 className="mt-6 text-3xl text-navy sm:text-4xl">
+          <h2 className="mt-4 text-2xl text-navy sm:text-4xl md:mt-6">
             Tres principios que sostienen cada pieza.
           </h2>
         </Reveal>
 
-        <Stagger className="mt-20 grid gap-6 md:grid-cols-3">
+        <Stagger className="mt-8 flex gap-4 overflow-x-auto pb-2 snap-x snap-mandatory md:mt-20 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:pb-0">
           {philosophy.map(({ icon: Icon, title, text }) => (
-            <StaggerItem key={title}>
-              <div className="group h-full rounded-3xl border border-border/70 bg-background p-10 shadow-soft transition-all duration-700 hover:-translate-y-1.5 hover:shadow-lift">
+            <StaggerItem
+              key={title}
+              className="w-[82%] shrink-0 snap-center sm:w-[60%] md:w-auto md:shrink"
+            >
+              <div className="group h-full rounded-3xl border border-border/70 bg-background p-6 shadow-soft transition-all duration-700 hover:-translate-y-1.5 hover:shadow-lift md:p-10">
                 <Icon
-                  className="h-7 w-7 text-walnut transition-transform duration-700 group-hover:scale-110"
+                  className="h-6 w-6 text-walnut transition-transform duration-700 group-hover:scale-110 md:h-7 md:w-7"
                   strokeWidth={1.3}
                 />
-                <h3 className="mt-8 text-2xl text-navy">{title}</h3>
-                <div className="hairline my-6" />
+                <h3 className="mt-5 text-xl text-navy md:mt-8 md:text-2xl">{title}</h3>
+                <div className="hairline my-4 md:my-6" />
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   {text}
                 </p>
@@ -344,7 +347,7 @@ export function WhyUs() {
     offset: ["start end", "start start"],
   });
 
-  const distance = mobile ? 24 : 80;
+  const distance = mobile ? 44 : 80;
   const rawY = useTransform(scrollYProgress, [0, 1], [distance, 0]);
   const y = useSpring(rawY, { stiffness: 120, damping: 26, mass: 0.4 });
   const opacity = useTransform(scrollYProgress, [0, 1], [0.5, 1]);
