@@ -224,7 +224,7 @@ const philosophy = [
 
 export function Philosophy() {
   return (
-    <section id="filosofia" className="sticky top-0 z-0 bg-mist py-28 lg:py-36">
+    <section id="filosofia" className="z-0 bg-mist py-28 md:sticky md:top-0 lg:py-36">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <Reveal className="mx-auto max-w-2xl text-center">
           <Eyebrow>Nuestra filosofía</Eyebrow>
