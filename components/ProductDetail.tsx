@@ -25,7 +25,7 @@ export function ProductDetail({
   const [qty, setQty] = useState(1);
   const [tab, setTab] = useState<Tab>("especificaciones");
 
-  const image = product.images[activeImage] ?? product.images[0];
+  const image = product.images[activeImage] ?? product.images[0] ?? null;
   const reviews = getProductReviews(product.id);
 
   return (
@@ -44,12 +44,15 @@ export function ProductDetail({
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
           <div className="aspect-4/3 overflow-hidden">
-            <PlaceholderImage
-              icon={image.icon}
-              swatch={image.swatch}
-              alt={image.alt}
-              className="h-full w-full"
-            />
+            {image ? (
+              <img
+                src={image.url}
+                alt={image.alt}
+                className="h-full w-full object-cover"
+              />
+            ) : (
+              <PlaceholderImage alt={product.title} className="h-full w-full" />
+            )}
           </div>
           {product.images.length > 1 && (
             <div className="mt-3 flex gap-3">
@@ -61,7 +64,7 @@ export function ProductDetail({
                     i === activeImage ? "border-copper-600" : "border-transparent"
                   }`}
                 >
-                  <PlaceholderImage icon={img.icon} swatch={img.swatch} alt={img.alt} className="h-full w-full" />
+                  <img src={img.url} alt={img.alt} className="h-full w-full object-cover" />
                 </button>
               ))}
             </div>

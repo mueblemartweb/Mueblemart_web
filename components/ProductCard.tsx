@@ -15,12 +15,19 @@ export function ProductCard({ product }: { product: Product }) {
         href={`/productos/${product.slug}`}
         className="relative block aspect-4/3 overflow-hidden bg-cream-200"
       >
-        <PlaceholderImage
-          icon={product.images[0].icon}
-          swatch={product.images[0].swatch}
-          alt={product.title}
-          className="h-full w-full transition-transform duration-300 group-hover:scale-105"
-        />
+        {product.images[0] ? (
+          <img
+            src={product.images[0].url}
+            alt={product.images[0].alt}
+            loading="lazy"
+            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+        ) : (
+          <PlaceholderImage
+            alt={product.title}
+            className="h-full w-full transition-transform duration-300 group-hover:scale-105"
+          />
+        )}
         {!product.available && (
           <span className="absolute left-2 top-2 bg-navy-800 px-2 py-1 text-xs text-white">
             Agotado

@@ -1,42 +1,27 @@
-export type ProductCategory =
-  | "Sala"
-  | "Comedor"
-  | "Recámara"
-  | "Estudio"
-  | "Exterior"
-  | "Decoración";
-
-export type ProductMaterial = "Madera" | "Tela" | "Piel" | "Metal";
-
-export type ProductIcon =
-  | "sofa"
-  | "armchair"
-  | "table"
-  | "bed"
-  | "lamp"
-  | "chair"
-  | "shelf"
-  | "vase";
-
 export interface ProductImage {
-  icon: ProductIcon;
-  swatch: string;
+  url: string;
   alt: string;
+}
+
+export interface ProductVariant {
+  id: string;
+  title: string;
+  price: number;
+  available: boolean;
 }
 
 export interface Product {
   id: string;
   slug: string;
   title: string;
-  category: ProductCategory;
+  category: string;
+  type: string;
   price: number;
   compareAtPrice?: number;
-  material: ProductMaterial;
-  colorName: string;
-  colorSwatch: string;
   description: string;
   specs: Record<string, string>;
   images: ProductImage[];
   available: boolean;
-  featured?: boolean;
+  variantId: string;
+  variants: ProductVariant[];
 }

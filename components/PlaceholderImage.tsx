@@ -1,5 +1,4 @@
-import { ProductIcon } from "@/lib/types";
-import { productIcons } from "./icons";
+import { ArmchairIcon } from "./icons";
 
 function shade(hex: string, amount: number) {
   const clean = hex.replace("#", "");
@@ -14,17 +13,14 @@ function shade(hex: string, amount: number) {
 }
 
 export function PlaceholderImage({
-  icon,
-  swatch,
+  swatch = "#1b2a4a",
   alt,
   className = "",
 }: {
-  icon: ProductIcon;
-  swatch: string;
+  swatch?: string;
   alt: string;
   className?: string;
 }) {
-  const Icon = productIcons[icon];
   const from = shade(swatch, 60);
   const to = shade(swatch, -20);
 
@@ -35,7 +31,7 @@ export function PlaceholderImage({
       className={`flex items-center justify-center ${className}`}
       style={{ background: `linear-gradient(135deg, ${from}, ${to})` }}
     >
-      <Icon className="h-1/2 w-1/2 text-white/90" />
+      <ArmchairIcon className="h-1/2 w-1/2 text-white/90" />
     </div>
   );
 }

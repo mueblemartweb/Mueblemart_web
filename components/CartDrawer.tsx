@@ -46,12 +46,15 @@ export function CartDrawer() {
                     onClick={closeCart}
                     className="h-16 w-16 shrink-0"
                   >
-                    <PlaceholderImage
-                      icon={item.icon}
-                      swatch={item.swatch}
-                      alt={item.title}
-                      className="h-full w-full"
-                    />
+                    {item.imageUrl ? (
+                      <img
+                        src={item.imageUrl}
+                        alt={item.title}
+                        className="h-full w-full object-cover"
+                      />
+                    ) : (
+                      <PlaceholderImage alt={item.title} className="h-full w-full" />
+                    )}
                   </Link>
                   <div className="flex flex-1 flex-col gap-1">
                     <div className="flex items-start justify-between gap-2">

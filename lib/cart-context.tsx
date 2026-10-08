@@ -12,11 +12,11 @@ import { Product } from "./types";
 
 export interface CartItem {
   productId: string;
+  variantId: string;
   slug: string;
   title: string;
   price: number;
-  icon: Product["images"][number]["icon"];
-  swatch: string;
+  imageUrl?: string;
   qty: number;
 }
 
@@ -42,8 +42,10 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
+    // localStorage is only reachable client-side post-mount; this can't be read during render.
     try {
       const raw = window.localStorage.getItem(STORAGE_KEY);
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       if (raw) setItems(JSON.parse(raw));
     } catch {
       // ignore corrupted storage
@@ -71,11 +73,11 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         ...prev,
         {
           productId: product.id,
+          variantId: product.variantId,
           slug: product.slug,
           title: product.title,
           price: product.price,
-          icon: product.images[0].icon,
-          swatch: product.images[0].swatch,
+          imageUrl: product.images[0]?.url,
           qty,
         },
       ];

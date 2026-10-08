@@ -1,8 +1,11 @@
 import { notFound } from "next/navigation";
-import { getProductBySlug, getRelatedProducts, products } from "@/lib/mock-products";
+import { getAllProducts, getProductBySlug, getRelatedProducts } from "@/lib/shopify-products";
 import { ProductDetail } from "@/components/ProductDetail";
 
-export function generateStaticParams() {
+export const revalidate = 3600;
+
+export async function generateStaticParams() {
+  const products = await getAllProducts();
   return products.map((p) => ({ slug: p.slug }));
 }
 
@@ -12,7 +15,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const product = getProductBySlug(slug);
+  const product = await getProductBySlug(slug);
   return { title: product ? `${product.title} | Mueblería Mueble-Mart` : "Producto no encontrado" };
 }
 
@@ -22,10 +25,11 @@ export default async function ProductPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const product = getProductBySlug(slug);
+  const product = await getProductBySlug(slug);
   if (!product) notFound();
 
-  const related = getRelatedProducts(product);
+  const allProducts = await getAllProducts();
+  const related = getRelatedProducts(product, allProducts);
 
   return <ProductDetail product={product} related={related} />;
 }
