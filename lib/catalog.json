@@ -1,0 +1,902 @@
+[
+ {
+  "slug": "abril",
+  "title": "Abril",
+  "category": "comedores",
+  "description": "Ant. Material: Veteado Vino. Tapiz: Cantela Platino. Características: 6/s. Piezas: pieza sin encabezado impreso.",
+  "medidas": "Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm",
+  "price": 0,
+  "image": "/productos/abril.jpg"
+ },
+ {
+  "slug": "belice",
+  "title": "Belice",
+  "category": "comedores",
+  "description": "Ant. Material: MDF Chapa Ocume. Tapiz: Brisalia Marfil. Características: 6/s. Piezas: MESA, SILLA.",
+  "medidas": "MESA: alto 80 cm, largo 160 cm, fondo 100 cm; SILLA: alto 80 cm, largo 58 cm, fondo 55 cm",
+  "price": 0,
+  "image": "/productos/belice.jpg"
+ },
+ {
+  "slug": "cancun",
+  "title": "Cancun",
+  "category": "comedores",
+  "description": "Ant. Material: Parota. Tapiz: Crepi Cocoa. Características: 6/s. Piezas: pieza sin encabezado impreso.",
+  "medidas": "Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm",
+  "price": 0,
+  "image": "/productos/cancun.jpg"
+ },
+ {
+  "slug": "greco-kentucky",
+  "title": "Greco Kentucky",
+  "category": "comedores",
+  "description": "Modelo Greco: Ante. Material: Chapa Tabaco. Tapiz: Cántela Oreo. Características: 6/s. Piezas: pieza sin encabezado impreso. Modelo Kentucky: Ante. Material: Chapa Ocume. Tapiz: Brisalia Café. Características: 6/s. Piezas: MESA, SILLA.",
+  "medidas": "Greco: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm | Kentucky: MESA: alto 80 cm, largo 160 cm, fondo 100 cm; SILLA: alto 108 cm, largo 46 cm, fondo 50 cm",
+  "price": 0,
+  "image": "/productos/greco-kentucky.jpg"
+ },
+ {
+  "slug": "irlanda-croacia",
+  "title": "Irlanda Croacia",
+  "category": "comedores",
+  "description": "Modelo Irlanda: Ant. Material: Melamina Natura. Tapiz: Cantela Oxford. Características: 6/s. Piezas: pieza sin encabezado impreso. Modelo Croacia: Ant. Material: Melamina Natura. Tapiz: Cantela Coffe. Características: 6/s. Piezas: pieza sin encabezado impreso.",
+  "medidas": "Irlanda: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm | Croacia: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm",
+  "price": 0,
+  "image": "/productos/irlanda-croacia.jpg"
+ },
+ {
+  "slug": "luiciana-maribel",
+  "title": "Luiciana Maribel",
+  "category": "comedores",
+  "description": "Modelo Luciana: Ant. Material: Cardeado Nogal. Tapiz: Cantela Capuchino. Características: 6/s. Piezas: pieza sin encabezado impreso. Modelo Mariel: Ant. Material: Cardeado Nogal. Tapiz: Cantela Oreo. Características: 6/s. Piezas: pieza sin encabezado impreso.",
+  "medidas": "Luciana: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm | Mariel: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm",
+  "price": 0,
+  "image": "/productos/luiciana-maribel.jpg"
+ },
+ {
+  "slug": "monaco-grullo",
+  "title": "Monaco Grullo",
+  "category": "comedores",
+  "description": "Modelo Mónaco: Ant. Material: Natura / Marmol Negro. Tapiz: Plash Café. Características: 6/s. Piezas: pieza sin encabezado impreso. Modelo Grullo: Ant. Material: Pino Malibu. Tapiz: Carnley Oxford. Características: 6/s. Piezas: pieza sin encabezado impreso.",
+  "medidas": "Mónaco: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm | Grullo: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm",
+  "price": 0,
+  "image": "/productos/monaco-grullo.jpg"
+ },
+ {
+  "slug": "premium-montreal",
+  "title": "Premium Montreal",
+  "category": "comedores",
+  "description": "Modelo Premium: Ante. Material: Chapa Parota. Tapiz: Brisalia Silver. Características: 6/s. Piezas: MESA, SILLA. Modelo Montreal: Ant. Material: Chapa Ocupe. Tapiz: Cantela Capuchino. Características: 6/s. Piezas: CUBIERTA, PEDESTAL, SILLA.",
+  "medidas": "Premium: MESA: alto 82 cm, largo 160 cm, fondo 100 cm; SILLA: alto 96 cm, largo 56 cm, fondo 56 cm | Montreal: CUBIERTA: alto 9 cm, largo 160 cm, fondo 100 cm; PEDESTAL: alto 80 cm, largo 80 cm, fondo 40 cm; SILLA: alto 102 cm, largo 44 cm, fondo 58 cm",
+  "price": 0,
+  "image": "/productos/premium-montreal.jpg"
+ },
+ {
+  "slug": "tulum-ecuador",
+  "title": "Tulum Ecuador",
+  "category": "comedores",
+  "description": "Modelo Tulum: Ant. Material: Natura. Tapiz: Crispi Gris Obscuro. Características: 6/s. Piezas: pieza sin encabezado impreso. Modelo Ecuador: Ant. Material: Melamina Natura. Tapiz: Cantela Capuchino. Características: 6/s. Piezas: pieza sin encabezado impreso.",
+  "medidas": "Tulum: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm | Ecuador: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm",
+  "price": 0,
+  "image": "/productos/tulum-ecuador.jpg"
+ },
+ {
+  "slug": "ximena-zuisa",
+  "title": "Ximena Zuisa",
+  "category": "comedores",
+  "description": "Modelo Ximena: Ant. Material: Pino Malibu / Concreto. Tapiz: Cantela Oreo. Características: 6/s. Piezas: CUBIERTA, PEDESTAL, SILLA. Modelo Suiza: Rec. Material: Pino Malibu. Tapiz: Oslo Avellana. Características: Ks. Piezas: pieza sin encabezado impreso.",
+  "medidas": "Ximena: CUBIERTA: alto 10 cm, largo 100 cm, fondo 160 cm; PEDESTAL: alto 77 cm, largo 80 cm, fondo 40 cm; SILLA: alto 110 cm, largo 47 cm, fondo 46 cm | Suiza: Pieza (sin encabezado impreso): alto 75 cm, largo 160 cm, fondo 100 cm",
+  "price": 0,
+  "image": "/productos/ximena-zuisa.jpg"
+ },
+ {
+  "slug": "goal-2",
+  "title": "Goal 2",
+  "category": "infantil",
+  "description": "Rec. Material: MÁRMOL BLANCO. Características: CABECERA CON LUZ LED. Piezas: CABECERA, BURO, CAJONERA, TOCADOR, MARCO.",
+  "medidas": "CABECERA: alto 160 cm, largo 135 cm, fondo 8 cm; BURO: alto 62 cm, largo 50 cm, fondo 33 cm; CAJONERA: alto 122 cm, largo 70 cm, fondo 34 cm; TOCADOR: alto 80 cm, largo 80 cm, fondo 34 cm; MARCO: alto 90 cm, largo 80 cm, fondo 7 cm",
+  "price": 0,
+  "image": "/productos/goal-2.jpg"
+ },
+ {
+  "slug": "goal",
+  "title": "Goal",
+  "category": "infantil",
+  "description": "Rec. Material: MÁRMOL NEGRO. Características: CABECERA CON LUZ LED. Piezas: CABECERA, BURO, CAJONERA, TOCADOR, MARCO.",
+  "medidas": "CABECERA: alto 160 cm, largo 135 cm, fondo 8 cm; BURO: alto 62 cm, largo 50 cm, fondo 33 cm; CAJONERA: alto 122 cm, largo 70 cm, fondo 34 cm; TOCADOR: alto 80 cm, largo 80 cm, fondo 34 cm; MARCO: alto 90 cm, largo 80 cm, fondo 7 cm",
+  "price": 0,
+  "image": "/productos/goal.jpg"
+ },
+ {
+  "slug": "reyna-doncella-princesa",
+  "title": "Reyna Doncella Princesa",
+  "category": "infantil",
+  "description": "Modelo Reyna: CAMAS - CUNAS. Material: Kenia Topo. Características: cama y escritorio, cuna y escritorio. Piezas: CAMA-CUNA, BURO, ESCRITORIO. Modelo Doncella: CAMAS - CUNAS. Material: Parota. Piezas: CAMA-CUNA. Modelo Princesa: CAMAS - CUNAS. Material: Marrón. Piezas: CAMA-CUNA, BURO.",
+  "medidas": "Reyna: CAMA-CUNA: alto 118 cm, largo 195 cm, fondo 103 cm; BURO: alto 50 cm, largo 45 cm, fondo 42 cm; ESCRITORIO: alto 70 cm, largo 103 cm, fondo 46 cm | Doncella: CAMA-CUNA: alto 118 cm, largo 195 cm, fondo 103 cm | Princesa: CAMA-CUNA: alto 118 cm, largo 195 cm, fondo 103 cm; BURO: alto 62 cm, largo 50 cm, fondo 50 cm",
+  "price": 0,
+  "image": "/productos/reyna-doncella-princesa.jpg"
+ },
+ {
+  "slug": "sonic",
+  "title": "Sonic",
+  "category": "infantil",
+  "description": "Rec. Material: Chapa Parota. Tapiz: Cántela Cream / Coffe. Características: Bocinas visibles en recuadro (sin texto en la página). Piezas: CABECERA, BURO, TOCADOR.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 13 cm; BURO: alto 60 cm, largo 50 cm, fondo 34 cm; TOCADOR: alto 180 cm, largo 120 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/sonic.jpg"
+ },
+ {
+  "slug": "placencia-elegant",
+  "title": "Placencia Elegant",
+  "category": "mesas-y-salas",
+  "description": "Modelo Plascencia: Jgo. Mesas. Material: Kenia Americano. Piezas: CENTRAL, LATERAL. Modelo Elegat: Jgo. Mesas. Material: MDF Chapa Parota. Piezas: CENTRAL, LATERAL.",
+  "medidas": "Plascencia: CENTRAL: alto 41 cm, largo 80 cm, fondo 80 cm; LATERAL: alto 50 cm, largo 50 cm, fondo 48 cm | Elegat: CENTRAL: alto 46 cm, largo 80 cm, fondo 80 cm; LATERAL: alto 56 cm, largo 50 cm, fondo 50 cm",
+  "price": 0,
+  "image": "/productos/placencia-elegant.jpg"
+ },
+ {
+  "slug": "euro-merida",
+  "title": "Euro Merida",
+  "category": "porta-pantallas-y-libreros",
+  "description": "Modelo Euro: Porta Pantalla. Material: MDF Cardeado Choco. Piezas: PORTA PANTALLA. Modelo Merida: Porta Pantalla. Material: MDF Cardeado Choco / Vino Veteado. Piezas: PORTA PANTALLA.",
+  "medidas": "Euro: PORTA PANTALLA: alto 103 cm, largo 120 cm, fondo 34 cm | Merida: PORTA PANTALLA: alto 71 cm, largo 150 cm, fondo 37 cm",
+  "price": 0,
+  "image": "/productos/euro-merida.jpg"
+ },
+ {
+  "slug": "lisboa-madrid",
+  "title": "Lisboa Madrid",
+  "category": "porta-pantallas-y-libreros",
+  "description": "Modelo Lisboa: Librero. Material: MDF Cardeado Color Choco. Piezas: LIBRERO. Modelo Madrid: Librero. Material: Cardeado Cherry. Piezas: LIBRERO.",
+  "medidas": "Lisboa: LIBRERO: alto 190 cm, largo 160 cm, fondo 37 cm | Madrid: LIBRERO: alto 180 cm, largo 150 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/lisboa-madrid.jpg"
+ },
+ {
+  "slug": "manchester-e-imperio",
+  "title": "Manchester E Imperio",
+  "category": "porta-pantallas-y-libreros",
+  "description": "Modelo Manchester: Librero. Material: MDF Cardeado Color Choco. Piezas: LIBRERO. Modelo Imperio: Librero. Material: MDF Cardeado Color Choco. Piezas: LIBRERO.",
+  "medidas": "Manchester: LIBRERO: alto 181 cm, largo 160 cm, fondo 37 cm | Imperio: LIBRERO: alto 180 cm, largo 180 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/manchester-e-imperio.jpg"
+ },
+ {
+  "slug": "marta-celi-areli",
+  "title": "Marta Celi Areli",
+  "category": "porta-pantallas-y-libreros",
+  "description": "Modelo Martha: Porta Pantalla. Material: MDF Cardeado Nogal. Piezas: PORTA PANTALLA. Modelo Celi: Porta Pantalla. Material: Veteado Negro. Piezas: PORTA PANTALLA. Modelo Areli: Porta Pantalla. Material: no indicado en el catálogo. Características: Color Tabaco. Piezas: PORTA PANTALLA.",
+  "medidas": "Martha: PORTA PANTALLA: alto 70 cm, largo 120 cm, fondo 32 cm | Celi: PORTA PANTALLA: alto 70 cm, largo 120 cm, fondo 32 cm | Areli: PORTA PANTALLA: alto 70 cm, largo 120 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/marta-celi-areli.jpg"
+ },
+ {
+  "slug": "pasencia-campeche",
+  "title": "Pasencia Campeche",
+  "category": "porta-pantallas-y-libreros",
+  "description": "Modelo Pascencia: Porta Pantalla. Material: Kenia Americano. Piezas: PORTA PANTALLA. Modelo Campeche: Porta Pantalla. Material: MDF Cardeado Choco / Vino Veteado. Piezas: PORTA PANTALLA.",
+  "medidas": "Pascencia: PORTA PANTALLA: alto 71 cm, largo 160 cm, fondo 40 cm | Campeche: PORTA PANTALLA: alto 71 cm, largo 150 cm, fondo 37 cm",
+  "price": 0,
+  "image": "/productos/pasencia-campeche.jpg"
+ },
+ {
+  "slug": "rocio-docan-roke",
+  "title": "Rocio Docan Roke",
+  "category": "porta-pantallas-y-libreros",
+  "description": "Modelo Rocio: Cajonera. Material: Mármol Blanco. Tapiz: Crepi Gris Claro. Piezas: CAJONERA. Modelo Duke: Cajonera. Material: Mármol Blanco. Piezas: TOCADOR, MARCO. Modelo Logan: Porta Pantalla. Material: Pino Malibú. Características: Con Sonido. Piezas: PORTA PANTALLA.",
+  "medidas": "Rocio: CAJONERA: alto 86 cm, largo 60 cm, fondo 37 cm | Duke: TOCADOR: alto 86 cm, largo 100 cm, fondo 36 cm; MARCO: alto 88 cm, largo 100 cm, fondo 11 cm | Logan: PORTA PANTALLA: alto 83 cm, largo 122 cm, fondo 36 cm",
+  "price": 0,
+  "image": "/productos/rocio-docan-roke.jpg"
+ },
+ {
+  "slug": "adriana",
+  "title": "Adriana",
+  "category": "recamaras",
+  "description": "Rec. Material: Parota 2. Tapiz: Cantela Oreo / Plata. Piezas: CABECERA, BURO, CAJONERA, MARCO, BASE.",
+  "medidas": "CABECERA: alto 161 cm, largo 150 cm, fondo 9 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; CAJONERA: alto 92 cm, largo 60 cm, fondo 32 cm; MARCO: alto 152 cm, largo 60 cm, fondo 17 cm; BASE: alto 45 cm, largo 60 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/adriana.jpg"
+ },
+ {
+  "slug": "aitana-y-marquez",
+  "title": "Aitana Y Marquez",
+  "category": "recamaras",
+  "description": "Modelo Aitana: Rec. Material: Parota. Tapiz: Cantela Cream. Características: Con luz LED. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO. Modelo Marquez: Rec. Material: Caoba. Tapiz: Cantela Cream. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "Aitana: CABECERA: alto 167 cm, largo 200 cm, fondo 11 cm; BURO: alto 70 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 122 cm, largo 80 cm, fondo 40 cm; ZAPATERO: alto 192 cm, largo 100 cm, fondo 40 cm | Marquez: CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 70 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 120 cm, largo 80 cm, fondo 40 cm; ZAPATERO: alto 187 cm, largo 80 cm, fondo 40 cm",
+  "price": 0,
+  "image": "/productos/aitana-y-marquez.jpg"
+ },
+ {
+  "slug": "alba",
+  "title": "Alba",
+  "category": "recamaras",
+  "description": "Rec. Material: PAROTA. Tapiz: CANTELA CREAM. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 167 cm, largo 200 cm, fondo 10 cm; BURO: alto 60 cm, largo 50 cm, fondo 34 cm; CAJONERA: alto 94 cm, largo 60 cm, fondo 34 cm; ZAPATERO: alto 180 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/alba.jpg"
+ },
+ {
+  "slug": "alexandra-y-margarita",
+  "title": "Alexandra Y Margarita",
+  "category": "recamaras",
+  "description": "Modelo Alexandra: Rec. Material: MDF Blanco. Tapiz: Terciopelo Gris. Características: Cabeceras con luz LED. Piezas: CAB., BURO, TOC., MARCO, PIECERA, BANCO. Modelo Margarita: Rec. Material: MDF Blanco. Tapiz: Terciopelo Silver. Características: Cabeceras con luz LED. Piezas: CABECERA, BURO, PIECERA, TORRES, MARCO.",
+  "medidas": "Alexandra: CAB.: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 62 cm, largo 60 cm, fondo 34 cm; TOC.: alto 80 cm, largo 120 cm, fondo 35 cm; MARCO: alto 100 cm, largo 120 cm, fondo 9 cm; PIECERA: alto 67 cm, largo 120 cm, fondo 33 cm; BANCO: alto 60 cm, largo 40 cm, fondo 33 cm | Margarita: CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 63 cm, largo 60 cm, fondo 33 cm; PIECERA: alto 66 cm, largo 120 cm, fondo 33 cm; TORRES: alto 181 cm, largo 40 cm, fondo 35 cm; MARCO: alto 182 cm, largo 60 cm, fondo 33 cm",
+  "price": 0,
+  "image": "/productos/alexandra-y-margarita.jpg"
+ },
+ {
+  "slug": "alicia",
+  "title": "Alicia",
+  "category": "recamaras",
+  "description": "Rec. Material: PAROTA. Tapiz: CANTELA OREO. Piezas: CABECERA, BURO, ZAPATERO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 9 cm; BURO: alto 62 cm, largo 50 cm, fondo 33 cm; ZAPATERO: alto 182 cm, largo 120 cm, fondo 31 cm",
+  "price": 0,
+  "image": "/productos/alicia.jpg"
+ },
+ {
+  "slug": "ambar",
+  "title": "Ambar",
+  "category": "recamaras",
+  "description": "Rec. Material: MDF BLANCO. Tapiz: TERCIOPELO ROSA BELLA. Piezas: CABECERA, BURO, TORRE, MARCO, TECHO, BAÚL.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 11 cm; BURO: alto 83 cm, largo 60 cm, fondo 33 cm; TORRE: alto 182 cm, largo 40 cm, fondo 35 cm; MARCO: alto 182 cm, largo 60 cm, fondo 30 cm; TECHO: alto 10 cm, largo 140 cm, fondo 35 cm; BAÚL: alto 68 cm, largo 120 cm, fondo 30 cm",
+  "price": 0,
+  "image": "/productos/ambar.jpg"
+ },
+ {
+  "slug": "antonela",
+  "title": "Antonela",
+  "category": "recamaras",
+  "description": "Rec. Material: PAROTA. Tapiz: CANTELA CREAM. Piezas: CABECERA, BURO, TOCADOR, MARCO, TORRE, TECHO, BANCO.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 12 cm; BURO: alto 70 cm, largo 60 cm, fondo 35 cm; TOCADOR: alto 92 cm, largo 110 cm, fondo 35 cm; MARCO: alto 90 cm, largo 110 cm, fondo 8 cm; TORRE: alto 192 cm, largo 38 cm, fondo 35 cm; TECHO: alto 10 cm, largo 110 cm, fondo 35 cm; BANCO: alto 46 cm, largo 36 cm, fondo 26 cm",
+  "price": 0,
+  "image": "/productos/antonela.jpg"
+ },
+ {
+  "slug": "argelia",
+  "title": "Argelia",
+  "category": "recamaras",
+  "description": "Rec. Material: Okume. Tapiz: Cantela Oreo. Piezas: CABECERA, BURO, ZAPATERO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 70 cm, largo 60 cm, fondo 39 cm; ZAPATERO: alto 185 cm, largo 120 cm, fondo 39 cm",
+  "price": 0,
+  "image": "/productos/argelia.jpg"
+ },
+ {
+  "slug": "atenas-y-platino",
+  "title": "Atenas Y Platino",
+  "category": "recamaras",
+  "description": "Modelo Atenas: Rec. Material: Pino Malibu / Mármol Bco.. Tapiz: Cantela Oreo. Características: Cabecera con Luz LED. Piezas: CABECERA, BURO, TOCADOR, MARCO, TORRE, BANCO. Modelo Platino: Rec. Material: Kenia Topo. Tapiz: Guiza Delfín / Carbón Sintético Cristallo Plata. Características: Cabecera y Toc. con Luz LED. Piezas: CABECERA, BURO, TOCADOR, MARCO.",
+  "medidas": "Atenas: CABECERA: alto 171 cm, largo 200 cm, fondo 12 cm; BURO: alto 70 cm, largo 60 cm, fondo 36 cm; TOCADOR: alto 86 cm, largo 120 cm, fondo 36 cm; MARCO: alto 90 cm, largo 120 cm, fondo 7 cm; TORRE: alto 181 cm, largo 40 cm, fondo 32 cm; BANCO: alto 45 cm, largo 36 cm, fondo 26 cm | Platino: CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 67 cm, largo 60 cm, fondo 40 cm; TOCADOR: alto 89 cm, largo 120 cm, fondo 36 cm; MARCO: alto 100 cm, largo 120 cm, fondo 7 cm",
+  "price": 0,
+  "image": "/productos/atenas-y-platino.jpg"
+ },
+ {
+  "slug": "audio",
+  "title": "Audio",
+  "category": "recamaras",
+  "description": "Rec. Material: Chapa Parota. Tapiz: Cantela Coffe / Oreo. Características: Bocinas visibles en recuadro (sin texto en la página). Piezas: CABECERA, BURO, ZAPATERO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 8 cm; BURO: alto 62 cm, largo 50 cm, fondo 33 cm; ZAPATERO: alto 181 cm, largo 120 cm, fondo 31 cm",
+  "price": 0,
+  "image": "/productos/audio.jpg"
+ },
+ {
+  "slug": "aura",
+  "title": "Aura",
+  "category": "recamaras",
+  "description": "Rec. Material: MDF BLANCO. Tapiz: TERCIOPELO ROSA BELLA. Piezas: CABECERA, BURO, TOCADOR, MARCO, BAÚL.",
+  "medidas": "CABECERA: alto 161 cm, largo 200 cm, fondo 15 cm; BURO: alto 63 cm, largo 70 cm, fondo 34 cm; TOCADOR: alto 88 cm, largo 120 cm, fondo 35 cm; MARCO: alto 100 cm, largo 120 cm, fondo 12 cm; BAÚL: alto 62 cm, largo 120 cm, fondo 33 cm",
+  "price": 0,
+  "image": "/productos/aura.jpg"
+ },
+ {
+  "slug": "barak",
+  "title": "Barak",
+  "category": "recamaras",
+  "description": "Rec. Material: DELFÍN. Tapiz: CANTELA PLATINO / OXFORD. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 169 cm, largo 200 cm, fondo 10 cm; BURO: alto 62 cm, largo 50 cm, fondo 34 cm; CAJONERA: alto 95 cm, largo 60 cm, fondo 34 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/barak.jpg"
+ },
+ {
+  "slug": "bety",
+  "title": "Bety",
+  "category": "recamaras",
+  "description": "Rec. Material: Casanova. Tapiz: Cantela Platino. Piezas: CABECERA, BURO, ZAPATERO, P/PANTALLA.",
+  "medidas": "CABECERA: alto 170 cm, largo 200 cm, fondo 10 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; ZAPATERO: alto 161 cm, largo 60 cm, fondo 30 cm; P/PANTALLA: alto 72 cm, largo 120 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/bety.jpg"
+ },
+ {
+  "slug": "camila",
+  "title": "Camila",
+  "category": "recamaras",
+  "description": "Rec. Material: Parota. Tapiz: Cántela Cream. Piezas: CABECERA, BURO, ZAPATERO, CAJONERA.",
+  "medidas": "CABECERA: alto 177 cm, largo 200 cm, fondo 12 cm; BURO: alto 60 cm, largo 60 cm, fondo 40 cm; ZAPATERO: alto 180 cm, largo 80 cm, fondo 35 cm; CAJONERA: alto 100 cm, largo 70 cm, fondo 40 cm",
+  "price": 0,
+  "image": "/productos/camila.jpg"
+ },
+ {
+  "slug": "cintya",
+  "title": "Cintya",
+  "category": "recamaras",
+  "description": "Rec. Material: Kenia Marrón. Tapiz: Terciopelo Rosabella. Piezas: CABECERA, BURO, TOCADOR, MARCO, TORRES.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 9 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; TOCADOR: alto 87 cm, largo 100 cm, fondo 35 cm; MARCO: alto 104 cm, largo 100 cm, fondo 11 cm; TORRES: alto 175 cm, largo 40 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/cintya.jpg"
+ },
+ {
+  "slug": "claudia",
+  "title": "Claudia",
+  "category": "recamaras",
+  "description": "Rec. Material: KENIA MARRÓN. Tapiz: TERCIOPELO ROSA BELLA. Piezas: CABECERA, BURO, TOCADOR, MARCO, TORRE, TECHO, BANCO.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 12 cm; BURO: alto 71 cm, largo 60 cm, fondo 35 cm; TOCADOR: alto 86 cm, largo 120 cm, fondo 35 cm; MARCO: alto 90 cm, largo 120 cm, fondo no impreso; TORRE: alto 184 cm, largo 40 cm, fondo 32 cm; TECHO: alto 8 cm, largo 120 cm, fondo 35 cm; BANCO: alto 46 cm, largo 36 cm, fondo 26 cm",
+  "price": 0,
+  "image": "/productos/claudia.jpg"
+ },
+ {
+  "slug": "cynthia",
+  "title": "Cynthia",
+  "category": "recamaras",
+  "description": "Toc. Material: Mármol Blanco. Piezas: TOCADOR, MARCO, TORRES.",
+  "medidas": "TOCADOR: alto 87 cm, largo 100 cm, fondo 35 cm; MARCO: alto 104 cm, largo 100 cm, fondo 11 cm; TORRES: alto 175 cm, largo 40 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/cynthia.jpg"
+ },
+ {
+  "slug": "denver",
+  "title": "Denver",
+  "category": "recamaras",
+  "description": "Rec. Material: Kenia Americano. Tapiz: Cantela Cream. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 170 cm, largo 200 cm, fondo 11 cm; BURO: alto 63 cm, largo 60 cm, fondo 33 cm; CAJONERA: alto 95 cm, largo 80 cm, fondo 33 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 33 cm",
+  "price": 0,
+  "image": "/productos/denver.jpg"
+ },
+ {
+  "slug": "dubay",
+  "title": "Dubay",
+  "category": "recamaras",
+  "description": "Rec. Material: Mármol Blanco. Tapiz: Terciopelo Gris. Piezas: CABECERA, BURO, TOCADOR, MARCO, TORRE, MARCO, BASE, PIECERA.",
+  "medidas": "CABECERA: alto 182 cm, largo 204 cm, fondo 13 cm; BURO: alto 74 cm, largo 60 cm, fondo 39 cm; TOCADOR: alto 83 cm, largo 120 cm, fondo 39 cm; MARCO: alto 101 cm, largo 120 cm, fondo 9 cm; TORRE: alto 181 cm, largo 40 cm, fondo 46 cm; MARCO: alto 171 cm, largo 81 cm, fondo 9 cm; BASE: alto 11 cm, largo 81 cm, fondo 39 cm; PIECERA: alto 64 cm, largo 110 cm, fondo 39 cm",
+  "price": 0,
+  "image": "/productos/dubay.jpg"
+ },
+ {
+  "slug": "elena",
+  "title": "Elena",
+  "category": "recamaras",
+  "description": "Rec. Material: Parota. Tapiz: Cantela Oreo. Piezas: CABECERA, BURO, CAJONERA, BASE, MARCO.",
+  "medidas": "CABECERA: alto 161 cm, largo 150 cm, fondo 9 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; CAJONERA: alto 92 cm, largo 60 cm, fondo 32 cm; BASE: alto 34 cm, largo 60 cm, fondo 32 cm; MARCO: alto 130 cm, largo 60 cm, fondo 16 cm",
+  "price": 0,
+  "image": "/productos/elena.jpg"
+ },
+ {
+  "slug": "emilia",
+  "title": "Emilia",
+  "category": "recamaras",
+  "description": "Rec. Material: Pino Malibú. Tapiz: Cántela Coffe / Cream. Piezas: CABECERA, BURO, CAJONERA, BASE, MARCO.",
+  "medidas": "CABECERA: alto 163 cm, largo 150 cm, fondo 9 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; CAJONERA: alto 92 cm, largo 60 cm, fondo 32 cm; BASE: alto 35 cm, largo 60 cm, fondo 32 cm; MARCO: alto 130 cm, largo 60 cm, fondo 16 cm",
+  "price": 0,
+  "image": "/productos/emilia.jpg"
+ },
+ {
+  "slug": "emma",
+  "title": "Emma",
+  "category": "recamaras",
+  "description": "Rec. Material: CAOBA VINO. Tapiz: CANTELA CREAM. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 9 cm; BURO: alto 63 cm, largo 50 cm, fondo 33 cm; CAJONERA: alto 125 cm, largo 60 cm, fondo 32 cm; ZAPATERO: alto 182 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/emma.jpg"
+ },
+ {
+  "slug": "espiral-2",
+  "title": "Espiral 2",
+  "category": "recamaras",
+  "description": "Rec. Material: DELFÍN. Tapiz: CANTELA PLATINO / OXFORD. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 168 cm, largo 200 cm, fondo 10 cm; BURO: alto 62 cm, largo 50 cm, fondo 34 cm; CAJONERA: alto 95 cm, largo 60 cm, fondo 34 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/espiral-2.jpg"
+ },
+ {
+  "slug": "espiral",
+  "title": "Espiral",
+  "category": "recamaras",
+  "description": "Rec. Material: Caoba Vino. Tapiz: Cantela Capuchino / Cream. Piezas: CABECERA, BURO, ZAPATERO, CAJONERA.",
+  "medidas": "CABECERA: alto 168 cm, largo 200 cm, fondo 10 cm; BURO: alto 62 cm, largo 50 cm, fondo 34 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 32 cm; CAJONERA: alto 95 cm, largo 60 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/espiral.jpg"
+ },
+ {
+  "slug": "estefany",
+  "title": "Estefany",
+  "category": "recamaras",
+  "description": "Rec. Material: Veteado Negro. Tapiz: Cantela Cream / Oreo. Piezas: CABECERA, BURO, TOCADOR.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 8 cm; BURO: alto 60 cm, largo 50 cm, fondo 34 cm; TOCADOR: alto 180 cm, largo 120 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/estefany.jpg"
+ },
+ {
+  "slug": "fernanda",
+  "title": "Fernanda",
+  "category": "recamaras",
+  "description": "Rec. Material: Kenia Marrón. Tapiz: Terciopelo Rosa Bella. Características: Cabecera con Luz Led. Piezas: CABECERA, BURO, TOCADOR, MARCO, TORRES.",
+  "medidas": "CABECERA: alto 169 cm, largo 160 cm, fondo 10 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; TOCADOR: alto 92 cm, largo 100 cm, fondo 36 cm; MARCO: alto 105 cm, largo 100 cm, fondo 8 cm; TORRES: alto 181 cm, largo 42 cm, fondo 31 cm",
+  "price": 0,
+  "image": "/productos/fernanda.jpg"
+ },
+ {
+  "slug": "gesell",
+  "title": "Gesell",
+  "category": "recamaras",
+  "description": "Rec. Material: Marrón. Tapiz: Terciopelo Rosa / Beige. Piezas: CABECERA, BURO, TOCADOR, MARCO, BANCO.",
+  "medidas": "CABECERA: alto 170 cm, largo 200 cm, fondo 8 cm; BURO: alto 63 cm, largo 50 cm, fondo 33 cm; TOCADOR: alto 85 cm, largo 120 cm, fondo 36 cm; MARCO: alto 90 cm, largo 120 cm, fondo 8 cm; BANCO: alto 45 cm, largo 35 cm, fondo 25 cm",
+  "price": 0,
+  "image": "/productos/gesell.jpg"
+ },
+ {
+  "slug": "gloria-y-montreal",
+  "title": "Gloria Y Montreal",
+  "category": "recamaras",
+  "description": "Modelo Gloria: Rec. Material: Parota. Tapiz: Cantela Cream. Piezas: CABECERA, BURO, ZAPATERO, COMODA. Modelo Montreal: Rec. Material: Parota 2. Tapiz: Cantela Cream. Piezas: CABECERA, BURO, ZAPATERO, CAJONERA.",
+  "medidas": "Gloria: CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 70 cm, largo 60 cm, fondo 40 cm; ZAPATERO: alto 190 cm, largo 80 cm, fondo 40 cm; COMODA: alto 122 cm, largo 80 cm, fondo 40 cm | Montreal: CABECERA: alto 170 cm, largo 200 cm, fondo 11 cm; BURO: alto 70 cm, largo 60 cm, fondo 40 cm; ZAPATERO: alto 191 cm, largo 70 cm, fondo 40 cm; CAJONERA: alto 116 cm, largo 80 cm, fondo 40 cm",
+  "price": 0,
+  "image": "/productos/gloria-y-montreal.jpg"
+ },
+ {
+  "slug": "grecia-y-afrodita",
+  "title": "Grecia Y Afrodita",
+  "category": "recamaras",
+  "description": "Modelo Grecia: Rec. Material: MDF Liso Blanco. Tapiz: Terciopelo Gris / Plata. Características: Sintético Cristallo Plata, Cabeceras con luz LED. Piezas: CABECERA, BURO, TOCADOR, MARCO, TORRE, BANCO. Modelo Afrodita: Rec. Material: MDF Liso Blanco. Tapiz: Terciopelo Rosabella. Características: Cabeceras con luz LED. Piezas: CABECERA, BURO, TOCADOR, MARCO.",
+  "medidas": "Grecia: CABECERA: alto 172 cm, largo 200 cm, fondo 12 cm; BURO: alto 63 cm, largo 60 cm, fondo 34 cm; TOCADOR: alto 83 cm, largo 120 cm, fondo 35 cm; MARCO: alto 99 cm, largo 120 cm, fondo 9 cm; TORRE: alto 181 cm, largo 40 cm, fondo 35 cm; BANCO: alto 60 cm, largo 50 cm, fondo 30 cm | Afrodita: CABECERA: alto 172 cm, largo 200 cm, fondo 12 cm; BURO: alto 63 cm, largo 60 cm, fondo 34 cm; TOCADOR: alto 81 cm, largo 123 cm, fondo 36 cm; MARCO: alto 90 cm, largo 120 cm, fondo 10 cm",
+  "price": 0,
+  "image": "/productos/grecia-y-afrodita.jpg"
+ },
+ {
+  "slug": "grecia",
+  "title": "Grecia",
+  "category": "recamaras",
+  "description": "Toc. Material: MDF Blanco. Piezas: TOCADOR, MARCO.",
+  "medidas": "TOCADOR: alto 83 cm, largo 120 cm, fondo 35 cm; MARCO: alto 99 cm, largo 120 cm, fondo 9 cm",
+  "price": 0,
+  "image": "/productos/grecia.jpg"
+ },
+ {
+  "slug": "imperial",
+  "title": "Imperial",
+  "category": "recamaras",
+  "description": "Rec. Material: PAROTA. Tapiz: CANTELA CREAM. Características: CON LUZ LED, CERRADURA DE T. ELECTRÓNICA. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 16 cm; BURO: alto 61 cm, largo 60 cm, fondo 33 cm; CAJONERA: alto 88 cm, largo 120 cm, fondo 36 cm; ZAPATERO: alto 121 cm, largo 70 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/imperial.jpg"
+ },
+ {
+  "slug": "ines-y-rebeca",
+  "title": "Ines Y Rebeca",
+  "category": "recamaras",
+  "description": "Modelo Ines: Rec. Material: MDF Liso Blanco. Tapiz: Terciopelo Rosa Bella. Piezas: CAB., BURO, CAJ., TOC., MARCO, BANCO. Modelo Rebeca: Rec. Material: MDF Liso Blanco. Tapiz: Terciopelo Azul. Piezas: CAB., BURO, CAJ., TOC., MARCO, BANCO.",
+  "medidas": "Ines: CAB.: alto 152 cm, largo 135 cm, fondo 6 cm; BURO: alto 60 cm, largo 50 cm, fondo 34 cm; CAJ.: alto 120 cm, largo 70 cm, fondo 34 cm; TOC.: alto 88 cm, largo 80 cm, fondo 34 cm; MARCO: alto 90 cm, largo 80 cm, fondo 8 cm; BANCO: alto 55 cm, largo 30 cm, fondo 30 cm | Rebeca: CAB.: alto 152 cm, largo 135 cm, fondo 6 cm; BURO: alto 70 cm, largo 50 cm, fondo 34 cm; CAJ.: alto 120 cm, largo 70 cm, fondo 35 cm; TOC.: alto 88 cm, largo 80 cm, fondo 35 cm; MARCO: alto 80 cm, largo 80 cm, fondo 8 cm; BANCO: alto 55 cm, largo 30 cm, fondo 30 cm",
+  "price": 0,
+  "image": "/productos/ines-y-rebeca.jpg"
+ },
+ {
+  "slug": "irene",
+  "title": "Irene",
+  "category": "recamaras",
+  "description": "Rec. Material: PAROTA. Tapiz: CANTELA CREAM. Características: Cerradura de tarjeta electrónica. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 14 cm; BURO: alto 171 cm, largo 60 cm, fondo 36 cm; CAJONERA: alto 118 cm, largo 80 cm, fondo 36 cm; ZAPATERO: alto 191 cm, largo 100 cm, fondo 36 cm",
+  "price": 0,
+  "image": "/productos/irene.jpg"
+ },
+ {
+  "slug": "iris",
+  "title": "Iris",
+  "category": "recamaras",
+  "description": "Rec. Material: MDF BLANCO. Tapiz: TERCIOPELO GRIS. Piezas: CABECERA, BURO, TOCADOR, MARCO, CAJONERA.",
+  "medidas": "CABECERA: alto 161 cm, largo 200 cm, fondo 9 cm; BURO: alto 62 cm, largo 60 cm, fondo 32 cm; TOCADOR: alto 121 cm, largo 70 cm, fondo 32 cm; MARCO: alto 140 cm, largo 70 cm, fondo 9 cm; CAJONERA: alto 34 cm, largo 70 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/iris.jpg"
+ },
+ {
+  "slug": "isela",
+  "title": "Isela",
+  "category": "recamaras",
+  "description": "Rec. Material: Caoba. Tapiz: Cantela Cream. Piezas: CABECERA, BURO, P / PANTALLA, ZAPATERO.",
+  "medidas": "CABECERA: alto 167 cm, largo 200 cm, fondo 11 cm; BURO: alto 70 cm, largo 50 cm, fondo 32 cm; P / PANTALLA: alto 72 cm, largo 120 cm, fondo 32 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/isela.jpg"
+ },
+ {
+  "slug": "ivanna",
+  "title": "Ivanna",
+  "category": "recamaras",
+  "description": "Rec. Material: MDF Cardeado Blanco. Tapiz: Terciopelo Gris / Plata. Piezas: CABECERA, BURO, ZAPATERO, CAJONERA.",
+  "medidas": "CABECERA: alto 152 cm, largo 199 cm, fondo 11 cm; BURO: alto 63 cm, largo 60 cm, fondo 34 cm; ZAPATERO: alto 191 cm, largo 80 cm, fondo 33 cm; CAJONERA: alto 95 cm, largo 80 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/ivanna.jpg"
+ },
+ {
+  "slug": "joshua",
+  "title": "Joshua",
+  "category": "recamaras",
+  "description": "Rec. Material: Parota. Tapiz: Cantela Cream / Capuchino. Características: Cerradura con llave visible en recuadro (sin texto en la página). Piezas: CABECERA, BURO, ZAPATERO, COMODA.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 63 cm, largo 50 cm, fondo 32 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 32 cm; COMODA: alto 96 cm, largo 70 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/joshua.jpg"
+ },
+ {
+  "slug": "karla",
+  "title": "Karla",
+  "category": "recamaras",
+  "description": "Rec. Material: CAOBA. Piezas: CABECERA, BURO, CAJONERA, MARCO, BASE.",
+  "medidas": "CABECERA: alto 163 cm, largo 150 cm, fondo 9 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; CAJONERA: alto 92 cm, largo 60 cm, fondo 32 cm; MARCO: alto 130 cm, largo 60 cm, fondo 16 cm; BASE: alto 35 cm, largo 60 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/karla.jpg"
+ },
+ {
+  "slug": "katia",
+  "title": "Katia",
+  "category": "recamaras",
+  "description": "Rec. Material: PAROTA. Tapiz: CANTELA CREAM. Piezas: CABECERA, BURO, CAJONERA, MARCO, BASE.",
+  "medidas": "CABECERA: alto 161 cm, largo 200 cm, fondo 9 cm; BURO: alto 62 cm, largo 60 cm, fondo 32 cm; CAJONERA: alto 121 cm, largo 70 cm, fondo 32 cm; MARCO: alto 140 cm, largo 70 cm, fondo 9 cm; BASE: alto 34 cm, largo 70 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/katia.jpg"
+ },
+ {
+  "slug": "kenia",
+  "title": "Kenia",
+  "category": "recamaras",
+  "description": "Rec. Material: PINO MALIBÚ. Tapiz: CANTELA OREO. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 168 cm, largo 200 cm, fondo 10 cm; BURO: alto 62 cm, largo 50 cm, fondo 34 cm; CAJONERA: alto 121 cm, largo 60 cm, fondo 34 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/kenia.jpg"
+ },
+ {
+  "slug": "laura",
+  "title": "Laura",
+  "category": "recamaras",
+  "description": "Rec. Material: Chapa Okume. Características: Con luz LED en la Cabecera. Piezas: CABECERA, BURO, CAJONERA, BASE, MARCO.",
+  "medidas": "CABECERA: alto 160 cm, largo 200 cm, fondo 10 cm; BURO: alto 60 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 120 cm, largo 70 cm, fondo 40 cm; BASE: alto 40 cm, largo 70 cm, fondo 40 cm; MARCO: alto 160 cm, largo 70 cm, fondo 25 cm",
+  "price": 0,
+  "image": "/productos/laura.jpg"
+ },
+ {
+  "slug": "londres",
+  "title": "Londres",
+  "category": "recamaras",
+  "description": "Rec. Material: Okume. Piezas: CABECERA, BURO, TOCADOR, MARCO.",
+  "medidas": "CABECERA: alto 173 cm, largo 200 cm, fondo 15 cm; BURO: alto 70 cm, largo 65 cm, fondo 38 cm; TOCADOR: alto 90 cm, largo 155 cm, fondo 38 cm; MARCO: alto 101 cm, largo 135 cm, fondo 15 cm",
+  "price": 0,
+  "image": "/productos/londres.jpg"
+ },
+ {
+  "slug": "lupita",
+  "title": "Lupita",
+  "category": "recamaras",
+  "description": "Rec. Material: Chapa Parota. Tapiz: Cantela Cream. Piezas: CABECERA, BURO, ZAPATERO, CAJONERA.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 8 cm; BURO: alto 60 cm, largo 50 cm, fondo 34 cm; ZAPATERO: alto 180 cm, largo 80 cm, fondo 32 cm; CAJONERA: alto 94 cm, largo 60 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/lupita.jpg"
+ },
+ {
+  "slug": "luxemburgo",
+  "title": "Luxemburgo",
+  "category": "recamaras",
+  "description": "Variante 1: material Casanova, tapiz Terciopelo Oxford; Variante 2: material Natura, tapiz Terciopelo Café. Características: Con Sonido Incluido. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 167 cm, largo 200 cm, fondo 19 cm; BURO: alto 65 cm, largo 60 cm, fondo 38 cm; CAJONERA: alto 120 cm, largo 70 cm, fondo 38 cm; ZAPATERO: alto 180 cm, largo 70 cm, fondo 38 cm",
+  "price": 0,
+  "image": "/productos/luxemburgo.jpg"
+ },
+ {
+  "slug": "madison-y-ariel",
+  "title": "Madison Y Ariel",
+  "category": "recamaras",
+  "description": "Modelo Madison: Rec. Material: Natura. Tapiz: Cantela Cream. Características: Color Mármol Bco.. Piezas: CABECERA, BURO, TOCADOR, MARCO. Modelo Ariel: Rec. Material: MDF Delfín. Tapiz: Cantela Platino / Oxford. Características: Cabecera con Luz Led. Piezas: CAB., BURO, CAJ., BASE, MARCO.",
+  "medidas": "Madison: CABECERA: alto 161 cm, largo 150 cm, fondo 11 cm; BURO: alto 61 cm, largo 50 cm, fondo 32 cm; TOCADOR: alto 82 cm, largo 100 cm, fondo 31 cm; MARCO: alto 90 cm, largo 100 cm, fondo 9 cm | Ariel: CAB.: alto 161 cm, largo 150 cm, fondo 9 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; CAJ.: alto 92 cm, largo 60 cm, fondo 32 cm; BASE: alto 34 cm, largo 60 cm, fondo 32 cm; MARCO: alto 130 cm, largo 60 cm, fondo 16 cm",
+  "price": 0,
+  "image": "/productos/madison-y-ariel.jpg"
+ },
+ {
+  "slug": "margot",
+  "title": "Margot",
+  "category": "recamaras",
+  "description": "Rec. Material: Kenia Marrón. Tapiz: Terciopelo Rosa Bella. Piezas: CABECERA, BURO, COMODA, TOCADOR, MARCO, PIECERA.",
+  "medidas": "CABECERA: alto 185 cm, largo 204 cm, fondo 14 cm; BURO: alto 66 cm, largo 60 cm, fondo 39 cm; COMODA: alto 138 cm, largo 80 cm, fondo 39 cm; TOCADOR: alto 102 cm, largo 121 cm, fondo 39 cm; MARCO: alto 100 cm, largo 80 cm, fondo 10 cm; PIECERA: alto 85 cm, largo 120 cm, fondo 40 cm",
+  "price": 0,
+  "image": "/productos/margot.jpg"
+ },
+ {
+  "slug": "maribel",
+  "title": "Maribel",
+  "category": "recamaras",
+  "description": "Rec. Material: Caoba. Tapiz: Cantela Cream. Características: Cabecera con Luz Led. Piezas: CABECERA, BURO, CAJONERA, MARCO, BASE.",
+  "medidas": "CABECERA: alto 161 cm, largo 150 cm, fondo 9 cm; BURO: alto 62 cm, largo 50 cm, fondo 32 cm; CAJONERA: alto 92 cm, largo 60 cm, fondo 32 cm; MARCO: alto 130 cm, largo 60 cm, fondo 16 cm; BASE: alto 34 cm, largo 60 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/maribel.jpg"
+ },
+ {
+  "slug": "marina",
+  "title": "Marina",
+  "category": "recamaras",
+  "description": "Rec. Material: PAROTA. Tapiz: CANTELA CREAM. Características: Cerradura de tarjeta electrónica. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 162 cm, largo 200 cm, fondo 10 cm; BURO: alto 63 cm, largo 50 cm, fondo 32 cm; CAJONERA: alto 96 cm, largo 70 cm, fondo 32 cm; ZAPATERO: alto 182 cm, largo 92 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/marina.jpg"
+ },
+ {
+  "slug": "melany",
+  "title": "Melany",
+  "category": "recamaras",
+  "description": "Variante 1: material KENIA MARRÓN, tapiz ADOBE ROSA; Variante 2: material KENIA TOPO, tapiz GRIS OXFORD. Piezas: CAB., BURO, TOC., MARCO, TORRES, MARCO, PIECERA.",
+  "medidas": "CAB.: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 63 cm, largo 60 cm, fondo 33 cm; TOC.: alto 88 cm, largo 120 cm, fondo 36 cm; MARCO: alto 90 cm, largo 120 cm, fondo 10 cm; TORRES: alto 181 cm, largo 40 cm, fondo 35 cm; MARCO: alto 181 cm, largo 60 cm, fondo 33 cm; PIECERA: alto 66 cm, largo 120 cm, fondo 33 cm",
+  "price": 0,
+  "image": "/productos/melany.jpg"
+ },
+ {
+  "slug": "melody",
+  "title": "Melody",
+  "category": "recamaras",
+  "description": "Rec. Material: Chapa Parota. Características: SISTEMA DE SONIDO EN LA CABECERA, Con Sonido en la Cabecera. Piezas: CABECERA, BURO, TOCADOR, MARCO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 13 cm; BURO: alto 62 cm, largo 50 cm, fondo 34 cm; TOCADOR: alto 94 cm, largo 113 cm, fondo 40 cm; MARCO: alto 105 cm, largo 95 cm, fondo 11 cm",
+  "price": 0,
+  "image": "/productos/melody.jpg"
+ },
+ {
+  "slug": "merlina",
+  "title": "Merlina",
+  "category": "recamaras",
+  "description": "Rec. Material: CASA NOVA. Tapiz: TERCIOPELO OXFORD. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO, PIECERA.",
+  "medidas": "CABECERA: alto 184 cm, largo 200 cm, fondo 11 cm; BURO: alto 71 cm, largo 70 cm, fondo 40 cm; CAJONERA: alto 120 cm, largo 100 cm, fondo 40 cm; ZAPATERO: alto 180 cm, largo 100 cm, fondo 30 cm; PIECERA: alto 68 cm, largo 120 cm, fondo 39 cm",
+  "price": 0,
+  "image": "/productos/merlina.jpg"
+ },
+ {
+  "slug": "monica-y-iliana",
+  "title": "Monica Y Iliana",
+  "category": "recamaras",
+  "description": "Modelo Mónica: Rec. Material: Parota. Características: Con Luz LED. Piezas: CABECERA, BURO, ZAPATERO, CAJONERA. Modelo Iliana: Rec. Material: Kenia Marrón. Tapiz: Terciopelo Rosabella.",
+  "medidas": "Mónica: CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 68 cm, largo 60 cm, fondo 40 cm; ZAPATERO: alto 191 cm, largo 100 cm, fondo 40 cm; CAJONERA: alto 122 cm, largo 80 cm, fondo 40 cm | Iliana: medidas no impresas en el catálogo",
+  "price": 0,
+  "image": "/productos/monica-y-iliana.jpg"
+ },
+ {
+  "slug": "olivia",
+  "title": "Olivia",
+  "category": "recamaras",
+  "description": "Rec. Material: KENIA AMERICANO. Tapiz: CANTELA CREAM. Características: Compartimento Oculto Abre con Tarjeta Maestra. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 68 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 122 cm, largo 80 cm, fondo 40 cm; ZAPATERO: alto 191 cm, largo 100 cm, fondo 40 cm",
+  "price": 0,
+  "image": "/productos/olivia.jpg"
+ },
+ {
+  "slug": "paula",
+  "title": "Paula",
+  "category": "recamaras",
+  "description": "Rec. Material: CAOBA. Tapiz: CANTELA CREAM / CAPUCHINO. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 167 cm, largo 200 cm, fondo 10 cm; BURO: alto 60 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 120 cm, largo 70 cm, fondo 31 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/paula.jpg"
+ },
+ {
+  "slug": "polonia-2",
+  "title": "Polonia 2",
+  "category": "recamaras",
+  "description": "Rec. Material: Parota. Tapiz: Cantela Cream. Piezas: CABECERA, BURO, ZAPATERO, CAJONERA.",
+  "medidas": "CABECERA: alto 167 cm, largo 200 cm, fondo 10 cm; BURO: alto 60 cm, largo 50 cm, fondo 34 cm; ZAPATERO: alto 180 cm, largo 80 cm, fondo 32 cm; CAJONERA: alto 94 cm, largo 60 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/polonia-2.jpg"
+ },
+ {
+  "slug": "polonia",
+  "title": "Polonia",
+  "category": "recamaras",
+  "description": "Rec. Material: DELFÍN. Tapiz: CANTELA PLATINO. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 167 cm, largo 200 cm, fondo 10 cm; BURO: alto 60 cm, largo 50 cm, fondo 34 cm; CAJONERA: alto 94 cm, largo 60 cm, fondo 34 cm; ZAPATERO: alto 180 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/polonia.jpg"
+ },
+ {
+  "slug": "premium",
+  "title": "Premium",
+  "category": "recamaras",
+  "description": "Rec. Material: CHAPA PAROTA. Tapiz: CANTELA CAPUCHINO. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO, PIECERA.",
+  "medidas": "CABECERA: alto 182 cm, largo 200 cm, fondo 18 cm; BURO: alto 76 cm, largo 60 cm, fondo 38 cm; CAJONERA: alto 128 cm, largo 100 cm, fondo 38 cm; ZAPATERO: alto 182 cm, largo 100 cm, fondo 30 cm; PIECERA: alto 73 cm, largo 120 cm, fondo 38 cm",
+  "price": 0,
+  "image": "/productos/premium.jpg"
+ },
+ {
+  "slug": "raquel-y-madrid",
+  "title": "Raquel Y Madrid",
+  "category": "recamaras",
+  "description": "Modelo Raquel: Rec. Material: Caoba Vino. Tapiz: Cantela Cream. Piezas: CABECERA, BURO, ZAPATERO, CAJONERA. Modelo Madrid: Rec. Material: Kenia Caoba. Tapiz: Cantela Capuchino / Coffe. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "Raquel: CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 70 cm, largo 60 cm, fondo 40 cm; ZAPATERO: alto 192 cm, largo 80 cm, fondo 40 cm; CAJONERA: alto 122 cm, largo 80 cm, fondo 40 cm | Madrid: CABECERA: alto 172 cm, largo 200 cm, fondo 12 cm; BURO: alto 70 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 122 cm, largo 80 cm, fondo 40 cm; ZAPATERO: alto 192 cm, largo 100 cm, fondo 40 cm",
+  "price": 0,
+  "image": "/productos/raquel-y-madrid.jpg"
+ },
+ {
+  "slug": "rosita",
+  "title": "Rosita",
+  "category": "recamaras",
+  "description": "Rec. Material: Casanova. Tapiz: Cántela Oxford / Platino. Piezas: CABECERA, BURO, TOCADOR, MARCO.",
+  "medidas": "CABECERA: alto 162 cm, largo 150 cm, fondo 9 cm; BURO: alto 60 cm, largo 60 cm, fondo 32 cm; TOCADOR: alto 81 cm, largo 100 cm, fondo 36 cm; MARCO: alto 90 cm, largo 100 cm, fondo 10 cm",
+  "price": 0,
+  "image": "/productos/rosita.jpg"
+ },
+ {
+  "slug": "tapatia",
+  "title": "Tapatia",
+  "category": "recamaras",
+  "description": "Rec. Material: Chapa Okume. Características: Con Luz LED. Piezas: CABECERA, BURO, CÓMODA, MARCO, BASE.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 9 cm; BURO: alto 70 cm, largo 60 cm, fondo 40 cm; CÓMODA: alto 120 cm, largo 80 cm, fondo 40 cm; MARCO: alto 165 cm, largo 60 cm, fondo 31 cm; BASE: alto 40 cm, largo 60 cm, fondo 40 cm",
+  "price": 0,
+  "image": "/productos/tapatia.jpg"
+ },
+ {
+  "slug": "toleto-y-placencia",
+  "title": "Toleto Y Placencia",
+  "category": "recamaras",
+  "description": "Modelo Toledo: Rec. Material: Chapa Parota. Tapiz: Cántela Cream. Piezas: CABECERA, BURO, CAJONERA, BASE, MARCO. Modelo Plascencia: Rec. Material: Kenia Americano. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "Toledo: CABECERA: alto 171 cm, largo 200 cm, fondo 13 cm; BURO: alto 66 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 93 cm, largo 113 cm, fondo 40 cm; BASE: alto 40 cm, largo 60 cm, fondo 40 cm; MARCO: alto 140 cm, largo 60 cm, fondo 19 cm | Plascencia: CABECERA: alto 170 cm, largo 200 cm, fondo 11 cm; BURO: alto 66 cm, largo 60 cm, fondo 39 cm; CAJONERA: alto 110 cm, largo 90 cm, fondo 39 cm; ZAPATERO: alto 189 cm, largo 60 cm, fondo 39 cm",
+  "price": 0,
+  "image": "/productos/toleto-y-placencia.jpg"
+ },
+ {
+  "slug": "turquia",
+  "title": "Turquia",
+  "category": "recamaras",
+  "description": "Rec. Material: Chapa Okume. Piezas: CABECERA, BURO, CAJONERA, BASE, MARCO.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 13 cm; BURO: alto 69 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 120 cm, largo 80 cm, fondo 40 cm; BASE: alto 39 cm, largo 60 cm, fondo 40 cm; MARCO: alto 166 cm, largo 60 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/turquia.jpg"
+ },
+ {
+  "slug": "xcaret",
+  "title": "Xcaret",
+  "category": "recamaras",
+  "description": "Rec. Material: Kenia Marrón. Tapiz: Terciopelo Rosa Bella. Piezas: CABECERA, BURO, TOCADOR.",
+  "medidas": "CABECERA: alto 172 cm, largo 200 cm, fondo 8 cm; BURO: alto 60 cm, largo 50 cm, fondo 34 cm; TOCADOR: alto 180 cm, largo 120 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/xcaret.jpg"
+ },
+ {
+  "slug": "zayra",
+  "title": "Zayra",
+  "category": "recamaras",
+  "description": "Rec. Material: CAOBA. Tapiz: CANTELA CREAM. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 9 cm; BURO: alto 63 cm, largo 60 cm, fondo 37 cm; CAJONERA: alto 92 cm, largo 60 cm, fondo 37 cm; ZAPATERO: alto 181 cm, largo 80 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/zayra.jpg"
+ },
+ {
+  "slug": "zoe",
+  "title": "Zoe",
+  "category": "recamaras",
+  "description": "Rec. Material: CAOBA. Tapiz: CANTELA CREAM. Características: luz led. Piezas: CABECERA, BURO, CAJONERA, ZAPATERO.",
+  "medidas": "CABECERA: alto 171 cm, largo 200 cm, fondo 11 cm; BURO: alto 70 cm, largo 60 cm, fondo 40 cm; CAJONERA: alto 122 cm, largo 80 cm, fondo 40 cm; ZAPATERO: alto 188 cm, largo 100 cm, fondo 40 cm",
+  "price": 0,
+  "image": "/productos/zoe.jpg"
+ },
+ {
+  "slug": "adrian",
+  "title": "Adrian",
+  "category": "tocadores",
+  "description": "Toc. Material: MDF LISO BLANCO. Piezas: TOCADOR, MARCO.",
+  "medidas": "TOCADOR: alto 88 cm, largo 120 cm, fondo 36 cm; MARCO: alto 90 cm, largo 90 cm, fondo 7 cm",
+  "price": 0,
+  "image": "/productos/adrian.jpg"
+ },
+ {
+  "slug": "alex",
+  "title": "Alex",
+  "category": "tocadores",
+  "description": "Toc. Material: MÁRMOL BLANCO. Piezas: TOCADOR, MARCO, TORRE, BANCO.",
+  "medidas": "TOCADOR: alto 82 cm, largo 80 cm, fondo 35 cm; MARCO: alto 90 cm, largo 80 cm, fondo 13 cm; TORRE: alto 172 cm, largo 50 cm, fondo 36 cm; BANCO: alto 46 cm, largo 36 cm, fondo 25 cm",
+  "price": 0,
+  "image": "/productos/alex.jpg"
+ },
+ {
+  "slug": "angel-y-alondra",
+  "title": "Angel Y Alondra",
+  "category": "tocadores",
+  "description": "Modelo Ángel: Toc. Material: MDF Liso Blanco. Características: Con Luz LED. Piezas: TOCADOR, MARCO. Modelo Afrodita: Toc. Material: MDF Liso Blanco. Características: Con Luz LED. Piezas: TOCADOR, MARCO.",
+  "medidas": "Ángel: TOCADOR: alto 86 cm, largo 120 cm, fondo 36 cm; MARCO: alto 90 cm, largo 120 cm, fondo 10 cm | Afrodita: TOCADOR: alto 81 cm, largo 123 cm, fondo 36 cm; MARCO: alto 90 cm, largo 120 cm, fondo 10 cm",
+  "price": 0,
+  "image": "/productos/angel-y-alondra.jpg"
+ },
+ {
+  "slug": "anhelo",
+  "title": "Anhelo",
+  "category": "tocadores",
+  "description": "Toc. Material: MDF BLANCO. Piezas: TORRE, MARCO.",
+  "medidas": "TORRE: alto 181 cm, largo 40 cm, fondo 34 cm; MARCO: alto 181 cm, largo 80 cm, fondo 30 cm",
+  "price": 0,
+  "image": "/productos/anhelo.jpg"
+ },
+ {
+  "slug": "cristal",
+  "title": "Cristal",
+  "category": "tocadores",
+  "description": "Toc. Material: MDF Liso Blanco. Piezas: TOC., MARCO, BANCO.",
+  "medidas": "TOC.: alto 88 cm, largo 120 cm, fondo 36 cm; MARCO: alto 99 cm, largo 120 cm, fondo 10 cm; BANCO: alto 55 cm, largo 40 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/cristal.jpg"
+ },
+ {
+  "slug": "cynthia-tocador",
+  "title": "Cynthia Tocador",
+  "category": "tocadores",
+  "description": "Toc. Material: Mármol Blanco. Piezas: TOCADOR, MARCO, TORRES.",
+  "medidas": "TOCADOR: alto 87 cm, largo 100 cm, fondo 35 cm; MARCO: alto 104 cm, largo 100 cm, fondo 11 cm; TORRES: alto 175 cm, largo 40 cm, fondo 32 cm",
+  "price": 0,
+  "image": "/productos/cynthia-tocador.jpg"
+ },
+ {
+  "slug": "dante",
+  "title": "Dante",
+  "category": "tocadores",
+  "description": "Toc. Material: MÁRMOL BLANCO. Piezas: TORRE, MARCO.",
+  "medidas": "TORRE: alto 90 cm, largo 120 cm, fondo 37 cm; MARCO: alto 100 cm, largo 120 cm, fondo 8 cm",
+  "price": 0,
+  "image": "/productos/dante.jpg"
+ },
+ {
+  "slug": "deluxe",
+  "title": "Deluxe",
+  "category": "tocadores",
+  "description": "Toc. Material: MDF Liso Blanco. Piezas: TOC., MARCO.",
+  "medidas": "TOC.: alto 88 cm, largo 120 cm, fondo 40 cm; MARCO: alto 100 cm, largo 120 cm, fondo 13 cm",
+  "price": 0,
+  "image": "/productos/deluxe.jpg"
+ },
+ {
+  "slug": "dilan",
+  "title": "Dilan",
+  "category": "tocadores",
+  "description": "Toc. Material: MDF BLANCO. Piezas: TORRE, MARCO, BANCO.",
+  "medidas": "TORRE: alto 88 cm, largo 80 cm, fondo 33 cm; MARCO: alto 90 cm, largo 80 cm, fondo 21 cm; BANCO: alto 55 cm, largo 42 cm, fondo 33 cm",
+  "price": 0,
+  "image": "/productos/dilan.jpg"
+ },
+ {
+  "slug": "estetica",
+  "title": "Estetica",
+  "category": "tocadores",
+  "description": "Toc. Material: MDF Liso Blanco. Tapiz: Terciopelo Gris. Características: 2 Bancos. Piezas: TOCADOR, BANCOS, ESTANTE.",
+  "medidas": "TOCADOR: alto 81 cm, largo 120 cm, fondo 36 cm; BANCOS: alto 55 cm, largo 40 cm, fondo 40 cm; ESTANTE: alto 61 cm, largo 30 cm, fondo 14 cm",
+  "price": 0,
+  "image": "/productos/estetica.jpg"
+ },
+ {
+  "slug": "gael",
+  "title": "Gael",
+  "category": "tocadores",
+  "description": "Toc. Material: MDF BLANCO. Piezas: TOCADOR, MARCO, TORRE, BANCO.",
+  "medidas": "TOCADOR: alto 88 cm, largo 80 cm, fondo 33 cm; MARCO: alto 90 cm, largo 80 cm, fondo 8 cm; TORRE: alto 177 cm, largo 40 cm, fondo 33 cm; BANCO: alto 55 cm, largo 42 cm, fondo 34 cm",
+  "price": 0,
+  "image": "/productos/gael.jpg"
+ },
+ {
+  "slug": "grecia-con-torres",
+  "title": "Grecia Con Torres",
+  "category": "tocadores",
+  "description": "Toc. Material: MDF Blanco. Características: Con Torres. Piezas: TOC., MARCO, TORRES, BANCO.",
+  "medidas": "TOC.: alto 83 cm, largo 120 cm, fondo 35 cm; MARCO: alto 99 cm, largo 120 cm, fondo 9 cm; TORRES: alto 181 cm, largo 40 cm, fondo 35 cm; BANCO: alto 60 cm, largo 50 cm, fondo 30 cm",
+  "price": 0,
+  "image": "/productos/grecia-con-torres.jpg"
+ },
+ {
+  "slug": "grecia-futurity-y-berlin",
+  "title": "Grecia Futurity Y Berlin",
+  "category": "tocadores",
+  "description": "Modelo Grecia: Toc. Material: MDF Blanco. Piezas: TOCADOR, MARCO. Modelo Futurity: Toc. Material: Marrón. Características: Con luz LED. Piezas: TOCADOR, MARCO. Modelo Berlín: Toc. Material: Mármol Blanco. Características: Con luz LED. Piezas: TOCADOR, MARCO.",
+  "medidas": "Grecia: TOCADOR: alto 83 cm, largo 120 cm, fondo 35 cm; MARCO: alto 99 cm, largo 120 cm, fondo 9 cm | Futurity: TOCADOR: alto 90 cm, largo 120 cm, fondo 36 cm; MARCO: alto 115 cm, largo 120 cm, fondo 8 cm | Berlín: TOCADOR: alto 90 cm, largo 120 cm, fondo 36 cm; MARCO: alto 115 cm, largo 120 cm, fondo 8 cm",
+  "price": 0,
+  "image": "/productos/grecia-futurity-y-berlin.jpg"
+ },
+ {
+  "slug": "rebeca-y-ines",
+  "title": "Rebeca Y Ines",
+  "category": "tocadores",
+  "description": "Modelo Rebeca: Toc. Material: MDF Liso Blanco. Tapiz: Terciopelo Aqua. Piezas: TOCADOR, MARCO, BANCO. Modelo Ines: Toc. Material: MDF Liso Blanco. Tapiz: Terciopelo Rosa Bella. Piezas: TOCADOR, MARCO, BANCO.",
+  "medidas": "Rebeca: TOCADOR: alto 88 cm, largo 80 cm, fondo 35 cm; MARCO: alto 80 cm, largo 80 cm, fondo 8 cm; BANCO: alto 55 cm, largo 30 cm, fondo 30 cm | Ines: TOCADOR: alto 88 cm, largo 80 cm, fondo 34 cm; MARCO: alto 90 cm, largo 80 cm, fondo 8 cm; BANCO: alto 55 cm, largo 30 cm, fondo 30 cm",
+  "price": 0,
+  "image": "/productos/rebeca-y-ines.jpg"
+ }
+]

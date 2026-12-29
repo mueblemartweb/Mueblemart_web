@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { getAllProducts, getProductBySlug, getRelatedProducts } from "@/lib/shopify-products";
+import { getAllProducts, getProductBySlug, getRelatedProducts } from "@/lib/products";
 import { ProductDetail } from "@/components/ProductDetail";
 
 export const revalidate = 3600;

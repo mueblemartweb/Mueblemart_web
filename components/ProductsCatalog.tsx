@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { Product } from "@/lib/types";
-import { getAllProducts } from "@/lib/shopify-products";
+import { getAllProducts } from "@/lib/products";
 import { ProductCard } from "./ProductCard";
 import { FilterSidebar, Filters, DEFAULT_MAX_PRICE } from "./FilterSidebar";
 

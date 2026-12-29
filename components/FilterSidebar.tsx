@@ -1,6 +1,7 @@
 "use client";
 
 import { formatMXN } from "@/lib/format";
+import { categoryLabel } from "@/lib/products";
 
 export const DEFAULT_MAX_PRICE = 30000;
 
@@ -44,13 +45,14 @@ export function FilterSidebar({
                   }
                   className="h-4 w-4 accent-navy-800"
                 />
-                {cat}
+                {categoryLabel(cat)}
               </label>
             </li>
           ))}
         </ul>
       </div>
 
+      {maxPrice > 0 && (
       <div>
         <h3 className="mb-3 text-sm font-semibold text-navy-900">Precio</h3>
         <input
@@ -67,6 +69,7 @@ export function FilterSidebar({
           <span>{formatMXN(filters.maxPrice ?? maxPrice)}</span>
         </div>
       </div>
+      )}
 
       <div>
         <h3 className="mb-3 text-sm font-semibold text-navy-900">Disponibilidad</h3>

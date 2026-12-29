@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCart } from "@/lib/cart-context";
-import { formatMXN } from "@/lib/format";
+import { formatMXN, formatPrice } from "@/lib/format";
 import { PlaceholderImage } from "./PlaceholderImage";
 import { CloseIcon, MinusIcon, PlusIcon } from "./icons";
 
@@ -73,7 +73,7 @@ export function CartDrawer() {
                         <CloseIcon className="h-4 w-4" />
                       </button>
                     </div>
-                    <p className="text-sm text-navy-800">{formatMXN(item.price)}</p>
+                    <p className="text-sm text-navy-800">{formatPrice(item.price)}</p>
                     <div className="mt-1 flex items-center gap-2">
                       <button
                         onClick={() => updateQty(item.productId, item.qty - 1)}
@@ -101,7 +101,7 @@ export function CartDrawer() {
         <div className="border-t border-navy-100 px-6 py-5">
           <div className="mb-4 flex items-center justify-between text-base font-medium text-navy-900">
             <span>Subtotal:</span>
-            <span>{formatMXN(subtotal)}</span>
+            <span>{subtotal > 0 ? formatMXN(subtotal) : "Por confirmar"}</span>
           </div>
           <Link
             href="/checkout"
@@ -111,7 +111,7 @@ export function CartDrawer() {
               items.length === 0 ? "pointer-events-none opacity-50" : ""
             }`}
           >
-            Finalizar Compra
+            Cotizar por WhatsApp
           </Link>
           <button
             onClick={closeCart}

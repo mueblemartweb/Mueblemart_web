@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Star } from "lucide-react";
 import { Product } from "@/lib/types";
-import { formatMXN } from "@/lib/format";
+import { formatMXN, formatPrice } from "@/lib/format";
 import { useCart } from "@/lib/cart-context";
 import { getProductReviews } from "@/lib/reviews";
 import { PlaceholderImage } from "./PlaceholderImage";
@@ -74,7 +74,7 @@ export function ProductDetail({
         <div>
           <h1 className="font-serif text-3xl text-navy-900">{product.title}</h1>
           <div className="mt-2 flex items-center gap-3">
-            <p className="text-xl font-medium text-navy-800">{formatMXN(product.price)}</p>
+            <p className="text-xl font-medium text-navy-800">{formatPrice(product.price)}</p>
             {product.compareAtPrice && (
               <p className="text-navy-800/50 line-through">{formatMXN(product.compareAtPrice)}</p>
             )}

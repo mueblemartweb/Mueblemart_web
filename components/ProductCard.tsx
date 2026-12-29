@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { Product } from "@/lib/types";
-import { formatMXN } from "@/lib/format";
+import { formatMXN, formatPrice } from "@/lib/format";
 import { useCart } from "@/lib/cart-context";
+import { categoryLabel } from "@/lib/products";
 import { PlaceholderImage } from "./PlaceholderImage";
 
 export function ProductCard({ product }: { product: Product }) {
@@ -47,7 +48,7 @@ export function ProductCard({ product }: { product: Product }) {
       </Link>
       <div className="mt-3 space-y-1">
         <p className="text-xs tracking-wide text-copper-600 uppercase">
-          {product.category}
+          {categoryLabel(product.category)}
         </p>
         <Link href={`/productos/${product.slug}`}>
           <h3 className="font-medium text-navy-900 hover:underline">
@@ -55,7 +56,7 @@ export function ProductCard({ product }: { product: Product }) {
           </h3>
         </Link>
         <div className="flex items-center gap-2">
-          <p className="font-medium text-navy-800">{formatMXN(product.price)}</p>
+          <p className="font-medium text-navy-800">{formatPrice(product.price)}</p>
           {product.compareAtPrice && (
             <p className="text-sm text-navy-700/50 line-through">
               {formatMXN(product.compareAtPrice)}
