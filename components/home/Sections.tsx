@@ -73,12 +73,12 @@ export function Catalog() {
 /* ---------------- Colecciones Destacadas ---------------- */
 
 const collections = [
-  { name: "Sala", src: "/home/g5.jpg", alt: "Sala luminosa con sofá neutro" },
-  { name: "Comedor", src: "/home/g1.jpg", alt: "Comedor elegante con mesa redonda de madera" },
-  { name: "Recámara", src: "/home/g2.jpg", alt: "Recámara serena con cabecera de madera" },
-  { name: "Estudio", src: "/home/g4.jpg", alt: "Estudio en casa con escritorio de madera" },
-  { name: "Decoración", src: "/home/g3.jpg", alt: "Sillón azul marino con mesa auxiliar de nogal" },
-  { name: "Exterior", src: "/home/g6.jpg", alt: "Terraza con mobiliario de exterior al atardecer" },
+  { name: "Recámaras", slug: "recamaras", src: "/home/g2.jpg", alt: "Recámara serena con cabecera de madera" },
+  { name: "Tocadores", slug: "tocadores", src: "/home/g3.jpg", alt: "Tocadores de madera" },
+  { name: "Comedores", slug: "comedores", src: "/home/g1.jpg", alt: "Comedor elegante con mesa redonda de madera" },
+  { name: "Porta-pantallas y Libreros", slug: "porta-pantallas-y-libreros", src: "/home/g4.jpg", alt: "Librero y mueble porta-pantallas de madera" },
+  { name: "Infantil", slug: "infantil", src: "/home/g6.jpg", alt: "Muebles infantiles de madera" },
+  { name: "Mesas y Salas", slug: "mesas-y-salas", src: "/home/g5.jpg", alt: "Sala luminosa con sofá neutro" },
 ] as const;
 
 export function Collections() {
@@ -96,7 +96,7 @@ export function Collections() {
           {collections.map((c) => (
             <StaggerItem key={c.name}>
               <Link
-                href={`/productos?categoria=${encodeURIComponent(c.name)}`}
+                href={`/productos?categoria=${c.slug}`}
                 className="group relative block aspect-4/3 overflow-hidden rounded-2xl shadow-soft"
               >
                 <img
