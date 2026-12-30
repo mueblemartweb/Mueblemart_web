@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Star } from "lucide-react";
+import { Star, X, ZoomIn } from "lucide-react";
 import { Product } from "@/lib/types";
 import { formatMXN, formatPrice } from "@/lib/format";
 import { useCart } from "@/lib/cart-context";
@@ -24,6 +24,19 @@ export function ProductDetail({
   const [activeImage, setActiveImage] = useState(0);
   const [qty, setQty] = useState(1);
   const [tab, setTab] = useState<Tab>("especificaciones");
+  const [zoomOpen, setZoomOpen] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
+
+  useEffect(() => {
+    if (!zoomOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setZoomOpen(false);
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [zoomOpen]);
 
   const image = product.images[activeImage] ?? product.images[0] ?? null;
   const reviews = getProductReviews(product.id);
@@ -43,17 +56,23 @@ export function ProductDetail({
 
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
-          <div className="aspect-4/3 overflow-hidden">
+          <button
+            type="button"
+            onClick={() => image && (setZoomed(false), setZoomOpen(true))}
+            className="group relative block aspect-4/3 w-full cursor-zoom-in overflow-hidden"
+            aria-label="Ampliar imagen"
+          >
             {image ? (
-              <img
-                src={image.url}
-                alt={image.alt}
-                className="h-full w-full object-cover"
-              />
+              <img src={image.url} alt={image.alt} className="h-full w-full object-cover" />
             ) : (
               <PlaceholderImage alt={product.title} className="h-full w-full" />
             )}
-          </div>
+            {image && (
+              <span className="absolute bottom-3 right-3 flex items-center gap-1 bg-navy-900/80 px-2 py-1 text-xs text-white opacity-90 transition group-hover:opacity-100">
+                <ZoomIn className="h-4 w-4" /> Ampliar
+              </span>
+            )}
+          </button>
           {product.images.length > 1 && (
             <div className="mt-3 flex gap-3">
               {product.images.map((img, i) => (
@@ -202,6 +221,37 @@ export function ProductDetail({
           )}
         </div>
       </div>
+
+      {zoomOpen && image && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/90 p-4"
+          onClick={() => setZoomOpen(false)}
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Imagen ampliada de ${product.title}`}
+        >
+          <button
+            type="button"
+            onClick={() => setZoomOpen(false)}
+            className="absolute right-4 top-4 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white hover:bg-white/20"
+            aria-label="Cerrar"
+          >
+            <X className="h-6 w-6" />
+          </button>
+          <div className={zoomed ? "max-h-full max-w-full overflow-auto" : "max-h-full max-w-full"}>
+            <img
+              src={image.url}
+              alt={image.alt}
+              onClick={(e) => { e.stopPropagation(); setZoomed((z) => !z); }}
+              className={zoomed ? "max-w-none cursor-zoom-out" : "max-h-[90vh] w-auto max-w-full cursor-zoom-in object-contain"}
+              style={zoomed ? { width: "200%" } : undefined}
+            />
+          </div>
+          <p className="absolute bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap text-sm text-white/80">
+            Toca la imagen para {zoomed ? "reducir" : "ampliar más"} · ✕ para cerrar
+          </p>
+        </div>
+      )}
     </div>
   );
 }
